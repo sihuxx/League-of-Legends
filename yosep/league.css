@@ -1,0 +1,1003 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    color: inherit;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 게임모드 드롭다운 */
+
+
+
+@font-face {
+    /* 뒤로가기 버튼 */
+    font-family: 'pret';
+    src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'rix';
+    src: url(./font/rix모던고딕b.ttf);
+    font-weight: 200;
+    font-style: normal;
+}
+
+/* 헤더 */
+header {
+    position: fixed;
+    display: flex;
+    height: 85px;
+    width: 100%;
+    background-color: #16202fe8;
+    z-index: 1;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+}
+
+.list a {
+    color: white;
+    margin-right: 80px;
+    font-family: pret;
+    font-size: 18px;
+    transition: .3s;
+
+    &:hover {
+        color: rgb(233, 218, 87);
+    }
+}
+
+header .logo {
+    align-content: center;
+    padding-left: 80px;
+}
+
+header img {
+    width: 100px;
+}
+
+.left {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    width: 50%;
+}
+
+.right {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 10px;
+}
+
+.right a {
+    color: white;
+    margin-right: 40px;
+    margin-left: 40px;
+    font-size: 18px;
+    font-family: pret;
+    transition: .3s;
+
+    &:hover {
+        color: rgb(233, 218, 87);
+    }
+}
+
+.right p {
+    color: white;
+    text-align: center;
+}
+
+/* 헤더끝 */
+
+
+/* 메인 */
+
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    border: 1px solid black;
+}
+
+/* 키프레임 */
+@keyframes change {
+    0% {
+        background: url(./키프레임/key1.jpg) 30% 20% no-repeat;
+        background-size: cover;
+
+    }
+
+    20% {
+        background: url(./키프레임/key3.jpg) 30% 20% no-repeat;
+        background-size: cover;
+    }
+
+    40% {
+        background: url(./키프레임/key4.jpg) 30% 20% no-repeat;
+        background-size: cover;
+    }
+
+    60% {
+        background: url(./키프레임/key5.jpg) 30% 20% no-repeat;
+        background-size: cover;
+    }
+
+    80% {
+        background: url(./키프레임/key7.jpg) 30% 20% no-repeat;
+        background-size: cover;
+    }
+
+    100% {
+        background: url(./키프레임/key1.jpg) 30% 20% no-repeat;
+        background-size: cover;
+    }
+
+}
+
+
+/* 키프레임끝 */
+
+/* 라디오박스 */
+
+#move1 {
+    background: linear-gradient(to top, #0f0f0f, #16202f);
+    height: 750px;
+    display: flex;
+    align-items: center;
+}
+
+form {
+
+    margin-left: 350px;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+label h5 {
+    /* font-size: 14px; */
+    font-weight: normal;
+    margin-top: 10px;
+    /* font-family: rix; */
+    text-align: center;
+    color: white;
+    text-shadow: 0 0 2px #BAC8DE;
+}
+
+label img {
+
+    transition: 0.3s;
+    filter: drop-shadow(0 0 5px black);
+    opacity: 0.2;
+
+}
+
+label {
+    transition: 0.2s;
+    
+
+    &:hover img {
+        opacity: 1;
+        filter: drop-shadow(0 0 2px #BAC8DE);
+        margin-bottom: 10px;
+    }
+}
+
+/* input#image1 {
+    transition: 0.2s;
+} */
+
+section {
+    scroll-margin-top: 300px;
+}
+
+input#image1:checked~label img#img1 {
+    opacity: 1;
+}
+
+input#image2:checked~label img#img2 {
+    opacity: 1;
+}
+
+input#image3:checked~label img#img3 {
+    opacity: 1;
+}
+
+input#image1:checked~.position {
+
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+input#image2:checked~.position2 {
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input#image3:checked~.position3 {
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 비디오 1 */
+.position {
+    display: none;
+    left: 25%;
+    position: relative;
+    width: 580px;
+    height: 580px;
+    border-radius: 50%;
+    border: 1.5px solid rgb(233, 218, 87);
+    box-shadow: inset 0 0 10px;
+
+}
+
+.player {
+    overflow: hidden;
+    width: 550px;
+    height: 550px;
+    border-radius: 50%;
+    background-color: brown;
+    filter: drop-shadow(0 0 5px);
+}
+
+video {
+    position: relative;
+    right: 50%;
+    bottom: 40%;
+}
+
+/* 비디오 2 */
+
+.position2 {
+    display: none;
+    left: 25%;
+    position: relative;
+    width: 580px;
+    height: 580px;
+    border-radius: 50%;
+    border: 1.5px solid rgb(233, 218, 87);
+    box-shadow: inset 0 0 10px;
+
+}
+
+.player2 {
+    overflow: hidden;
+    width: 550px;
+    height: 550px;
+    border-radius: 50%;
+    background-color: brown;
+    filter: drop-shadow(0 0 5px);
+}
+
+/* 비디오 3 */
+.position3 {
+    display: none;
+    left: 25%;
+    position: relative;
+    width: 580px;
+    height: 580px;
+    border-radius: 50%;
+    border: 1.5px solid rgb(233, 218, 87);
+    box-shadow: inset 0 0 10px;
+
+}
+
+.player3 {
+    overflow: hidden;
+    width: 550px;
+    height: 550px;
+    border-radius: 50%;
+    background-color: brown;
+    filter: drop-shadow(0 0 5px);
+}
+
+.player3>video {
+    position: relative;
+    right: 40%;
+    bottom: 40%;
+}
+
+/* 라디오박스끝 */
+
+/* 라디오텍스트 */
+
+.videotext {
+    font-family: rix;
+    color: white;
+}
+
+.bigvidtx {
+
+    display: flex;
+
+}
+
+.videotext {
+    display: none;
+}
+
+/* 라디오텍스트끝 */
+
+
+/* 뒤로가기 버튼 */
+.main .back {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    position: absolute;
+    padding-right: 10px;
+    top: 110px;
+    left: 35px;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+.main .back .left {
+
+    transform: rotate(180deg);
+    color: white;
+    font-size: 25px;
+}
+
+.main .back .lefttext {
+    color: white;
+    width: 100px;
+    font-family: pret;
+}
+
+.main {
+    box-shadow: inset 0 0 300px;
+    animation: change infinite 15s linear;
+    height: 800px;
+}
+
+.main_text {
+    text-shadow: 0 0 10px #e2d0de;
+    font-family: rix;
+    color: white;
+}
+
+#text1 {
+    font-size: 26px;
+}
+
+#text2 {
+    font-size: 72px;
+    font-weight: bold;
+}
+
+#text3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    /* 추가 */
+}
+
+.main_border {
+    display: inline-block;
+    height: 800px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-left: 2vw;
+
+    /* 추가 */
+}
+
+/* 수정 */
+
+.main_content {
+    border: 1px solid white;
+    padding: 24px 4px;
+}
+
+.main_content a {
+    font-size: 19px;
+    background-color: #f2c94c;
+    color: black;
+    padding: 20px 40px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+
+    &:hover {
+        background-color: #f1d06d;
+    }
+}
+
+/* 협곡 */
+._content_sub_text h1 {
+    margin-bottom: 5px;
+    text-align: justify;
+    font-size: 26px;
+    display: none;
+}
+
+.sub_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+
+#sub1 {
+    font-size: 21px;
+    font-family: rix;
+    margin-bottom: 10px;
+    /* 수정 */
+}
+
+#sub2 {
+    font-size: 42px;
+    font-family: rix;
+    margin-bottom: 10px;
+    /* 수정 */
+}
+
+
+.sub_border {
+    background: linear-gradient(to bottom, #f7f7f7, #ACC0D7);
+
+}
+
+/* 팝업 
+.popup_bg {
+    display: none;
+    text-align: justify;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 600px;
+    background-size: 150px 150px;
+    background: linear-gradient(to bottom,#ffffff, #f3ecf2, #ffffff);
+    linear-gradient(to top, #d2d8e0, #ffffff)
+}
+.popup_bg3 {
+    text-align: justify;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 600px;
+    background-size: 150px 150px;
+    background: linear-gradient(to top,#ffffff, #f3f3ec, #ffffff);
+    linear-gradient(to top, #d2d8e0, #ffffff) 
+}
+
+.popup_bg2 {
+    text-align: justify;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 600px;
+    background-size: 150px 150px;
+    background: linear-gradient(to top,#ffffff, #ecf0f3, #ffffff);
+}
+
+.popup_bg img {
+    opacity: 0.45;
+    transition: .2s;
+    &:hover{
+        filter: drop-shadow(0 7px 5px #947b90);
+        opacity: 1;
+        padding-bottom: 10px;
+    }
+}
+.popup_bg2 img {
+    opacity: 0.45;
+    transition: .2s;
+    &:hover{
+        filter: drop-shadow(0 7px 5px #8695a3);
+        opacity: 1;
+        padding-bottom: 10px;
+    }
+}
+.popup_bg3 img {
+    opacity: 0.45;
+    transition: .2s;
+    &:hover{
+        filter: drop-shadow(0 7px 5px #a3a186);
+        opacity: 1;
+        padding-bottom: 10px;
+    }
+}
+.explain_text{
+    font-weight: bold;
+}
+
+.explain {
+    height: 600px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+    align-items: flex-start;
+}
+
+.explain2 {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.dropdown1>ul a {
+    display: block;
+    text-align: left;
+    line-height: 20px;
+
+}
+
+.dropdown1>ul>a {
+    font-size: 21px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.dropdown1>ul>a:hover {
+    color: #f2c94c;
+}
+
+.dropdown1 {
+    width: 130px;
+    margin-top: 10px;
+}
+
+.drop {
+    overflow: hidden;
+    height: 0;
+    transition: 0.3s;
+}
+
+.dropdown1>ul:hover .drop {
+    height: 40px;
+}
+
+.drop a {
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.drop a:hover {
+    color: #f2c94c;
+} */
+
+/* 모달창 */
+
+#modal1 {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    background-image: url(./images/background-modal1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: pret;
+}
+
+.backimage > a {
+    width: fit-content;
+    height: fit-content;
+}
+
+.black {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.dropdown-container {
+    flex-direction: column;
+    color: white;
+}
+
+.drop {
+    overflow: hidden;
+    height: 0;
+    transition: .3s;
+}
+
+.dropdown:hover > .drop {
+    height: 70px;
+}
+
+#modal1 img {
+    width: 150px;
+    transform: scale(1.0);
+    transition: .3s;
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.explain {
+    color: white;
+    margin-left: 25px;
+    font-weight: 350;
+    width: 500px;
+    font-size: 19px;
+}
+
+.dropdown a {
+    width: 150px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: 25px;
+    color: white;
+    padding: 5px;
+    margin-bottom: 15px;
+    transition: .3s;
+
+    &:hover {
+        color: #f1d06d;
+    }
+}
+
+#explain {
+    width: 700px;
+    visibility: hidden;
+    position: fixed;
+    top: 30%;
+    text-align: center;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    color: white;
+    padding: 80px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: .3s;
+    z-index: 1;
+}
+
+#explain:target {
+    visibility: visible;
+    opacity: 1;
+}
+
+#explain > a {
+    border-radius: 50%;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    padding: 5px 10px;
+    top: 10px;
+    right: 10px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #ffffff35;
+        color: white;
+    }
+}
+
+#explain > p {
+    margin-bottom: 2px;
+    font-size: 19px;
+    padding: 5px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #ffffff20;
+        /* color: white; */
+    }
+}
+
+#explain span {
+    font-weight: 500;
+    font-size: 22px;
+}
+
+#explain .bold {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+#modal2 {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-image: url(./images/background-modal3.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: pret;
+    background-attachment: fixed;
+}
+
+#modal2 img {
+    width: 150px;
+    transform: scale(1.0);
+    transition: .3s;
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+#explain2 {
+    width: 700px;
+    visibility: hidden;
+    position: fixed;
+    top: 30%;
+    text-align: center;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    color: white;
+    padding: 80px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: .3s;
+    z-index: 1;
+}
+
+#explain2:target {
+    visibility: visible;
+    opacity: 1;
+}
+
+#explain2 > a {
+    border-radius: 50%;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    padding: 5px 10px;
+    top: 10px;
+    right: 10px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #ffffff20;;
+        color: white;
+    }
+}
+
+#explain2 > p {
+    margin-bottom: 2px;
+    font-size: 19px;
+    padding: 5px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #ffffff20;
+        /* color: white; */
+    }
+}
+
+#explain2 span {
+    font-weight: 500;
+    font-size: 22px;
+}
+
+#explain2 .bold {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+#modal3 {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-image: url(./images/modal3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: pret;
+}
+
+#modal3 img {
+    width: 150px;
+    transform: scale(1.0);
+    transition: .3s;
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+#explain3 {
+    width: 700px;
+    visibility: hidden;
+    position: fixed;
+    top: 30%;
+    text-align: center;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    color: white;
+    padding: 80px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: .3s;
+    z-index: 1;
+}
+
+#explain3:target {
+    visibility: visible;
+    opacity: 1;
+}
+
+#explain3 > a {
+    border-radius: 50%;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    padding: 5px 10px;
+    top: 10px;
+    right: 10px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #ffffff20;
+        color: white;
+    }
+}
+
+#explain3 > p {
+    margin-bottom: 2px;
+    font-size: 19px;
+    padding: 5px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #ffffff20;
+        /* color: white; */
+    }
+}
+
+#explain3 span {
+    font-weight: 500;
+    font-size: 22px;
+}
+
+#explain3 .bold {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+footer {
+    height: 710px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topfoot {
+    padding: 50px;
+    border-top: 1px solid #434343;
+    height: 80px;
+    width: 100%;
+    background-color: #292929;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.topfoot a {
+    width: fit-content;
+    color: white;
+    font-weight: 550;
+    border-radius: 10px;
+    transition: .3s;
+    padding: 5px 20px;
+    font-size: 18px;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+}
+
+.footlogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    background-color: black;
+    margin-top: 10px;
+    margin-bottom: 60px;
+}
+
+.footlogo svg {
+    margin-top: 5px;
+    width: 20px;
+    fill: white;
+}
+
+.footlogo a {
+    background-color: #292929;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+.footwhere {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footwhere img {
+    width: 130px;
+    opacity: .5;
+    margin-bottom: 30px;
+
+    &:hover {
+        opacity: 1;
+    }
+}
+
+.footwhere .topp {
+    color: white;
+    width: 740px;
+    font-size: 17px;
+    text-align: center;
+    opacity: 0.5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footwhere .bottomp {
+    color: white;
+    width: 740px;
+    font-size: 17px;
+    text-align: center;
+    opacity: 0.5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footrule ul a{
+    width: fit-content;
+    color: white;
+    border-radius: 10px;
+    transition: .3s;
+    padding: 8px 20px;
+    letter-spacing: 1.2px;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+.footrule ul span {
+    font-weight: bold;
+}
+
+.footrule ul {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}

@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'pret';
+    src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    position: fixed;
+    display: flex;
+    height: 150px;
+    width: 100vw;
+    background: linear-gradient(rgb(46, 46, 46),rgb(53, 53, 53));
+}
+
+header .logo {
+    align-content: center;
+    padding-left: 80px;
+}
+
+header img {
+    width: 200px;
+}
+
+.left {
+    display: flex;
+    justify-content: center;
+    height: 150px;
+    width: 50%;
+}
+
+.dropdown {
+    display: flex;
+    align-items: center;
+}
+
+.dropdown .drop {
+    overflow: hidden;
+    height: 0;
+    background-color: rgb(53, 53, 53);
+    transition: .3s;
+}
+
+.dropdown > ul:hover > .drop {
+    height: 100px;
+}
+
+.dropdown > ul {
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    margin-right: 40px;
+}
+
+.dropdown > ul a {
+    color: white;
+    font-size: 18px;
+    line-height: 50px;
+    font-family: pret;
+
+    &:hover {
+        color: rgb(209, 197, 90);;
+    }
+}
+
+.drop > li:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.drop > li:hover > a {
+    color: rgb(209, 191, 90);
+}
+
+.drop > li {
+    width: 100px;
+    height: 50px;
+}
+
+.drop > li > a {
+    font-size: 16px;
+}
+
+.right {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 10px;
+}
+
+.right a {
+    color: white;
+    margin-right: 40px;
+    margin-left: 40px;
+    font-size: 18px;
+    font-family: pret;
+
+    &:hover {
+        color: rgb(209, 191, 90);
+    }
+}
+
+.right p {
+    color: white;
+    text-align: center;
+}
+

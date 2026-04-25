@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+header {
+  position: fixed;
+  display: flex;
+  height: 85px;
+  width: 100vw;
+  background-color: #16202fe8;
+  z-index: 1;
+}
+
+header a {
+  font-size: 18px;
+  font-family: pret;
+  color: white;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+}
+
+.list a {
+  width: fit-content;
+  margin-right: 50px;
+  text-align: center;
+  transition: .3s;
+
+  &:hover {
+      color: rgb(233, 218, 87);
+  }
+}
+
+header .logo {
+  align-content: center;
+  padding-left: 80px;
+}
+
+header img {
+  width: 100px;
+}
+
+.left {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  width: 50%;
+}
+
+.right {
+  width: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding-right: 80px;
+}
+
+.right a {
+  margin-right: 20px;
+  margin-left: 20px;
+  transition: .3s;
+
+  &:hover {
+      color: rgb(233, 218, 87);
+  }
+}
+
+.right p {
+  color: white;
+  text-align: center;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25%;
+}
+
+.center a {
+  color: white;
+  margin-right: 50px;
+  transition: .3s;
+
+  &:hover {
+      color: rgb(233, 218, 87);
+  }
+}
+
+/* main */
+
+main .back {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    position: absolute;
+    padding-right: 10px;
+    top: 110px;
+    left: 35px;
+
+    &:hover {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+}
+
+main .back .left {
+    transform: rotate(180deg);
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+}
+
+main .back .lefttext {
+    color: rgb(0, 0, 0);
+    width: 100px;
+    font-family: pret;
+}
+
+main .text {
+  padding-top: 250px;
+  text-align: center;
+}
+
+.text h1 {
+  font-size: 60px;
+  font-style: italic;
+}
+.text p {
+  font-size: 20px;
+  margin-top: 15px;
+  letter-spacing: 1.5px;
+}
+
+/* section */
+
+section {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.sec01 {
+  margin-top: 100px;
+}
+
+section .container {
+  width: 352px;
+  margin-top: 50px;
+}
+
+.container .namebk {
+  width: 352px;
+  height: 60px;
+
+  color: white;
+  background-color: rgb(20, 20, 43);
+  font-style: italic;
+  font-weight: bold;
+  font-size: 22px;
+
+  padding: 11px;
+  transition: .3s;
+}
+
+.container .imgbk {
+  width: 352px;
+  height: 397px;
+  overflow: hidden;
+}
+
+.imgbk > img {
+  transform: scale(1.0);
+  transition: .3s;
+  object-fit: cover;
+  width: 352px;
+  height: 397px;
+}
+
+.imgbk:hover > img {
+  transform: scale(1.05);
+}
+
+.imgbk:hover ~ .namebk {
+  background-color: rgb(71, 71, 89);
+}

@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'bold';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2504-1@1.0/PyeojinGothic-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+body {
+    background-image: url(../images/logbkbk.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.left {
+    width: 400px;
+    height: 100vh;
+    background-color: white;
+    text-align: center;
+}
+
+.left .img img {
+    width: 120px;
+    margin-top: 70px;
+}
+
+.left p {
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 80px;
+    margin-bottom: 20px;
+    font-family: bold;
+}
+
+.left input {
+    margin: 0 auto;
+    width: 300px;
+    padding: 15px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    background-color: rgba(233, 233, 233, 0.4);
+    border: 0;
+    font-family: bold;
+}
+
+.logid {
+    text-align: center;
+    width: fit-content;
+    margin: 0 auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.logid button {
+    width: 50px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 0;
+    margin-right: 10px;
+}
+
+
+.logid .facebook {
+    background-color: rgb(53, 157, 255);
+}
+
+.logid .google {
+    background-color: white;
+}
+
+.logid .apple {
+    background-color: black;
+}
+
+.logid .xbox {
+    background-color: rgb(67, 139, 48);
+}
+
+.logid .play {
+    background-color: rgb(40, 40, 180);
+}
+
+.left #log {
+    width: unset;
+    margin: unset;
+    margin-left: -150px;
+    margin-right: 10px;
+}
+
+.left label {
+    font-family: bold;
+}
+
+.left .sub {
+    display: block;
+    width: 50px;
+    height: 50px;
+    color: rgba(138, 138, 138, 0.634);
+    font-size: 25px;
+    text-align: center;
+    padding: 10px;
+    margin-top: 100px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+

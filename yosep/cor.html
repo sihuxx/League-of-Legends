@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 1000px;
+        }
+
+        .a {
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 520px;
+            height: 520px;
+            border: 1px solid red;
+        }
+        .b{
+            overflow: hidden;
+            border-radius: 50%;
+            width: 500px;
+            height: 500px;
+            background-color: antiquewhite;
+        }
+        video{
+            
+            bottom: 35%;
+            right: 100%;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="a">
+        <div class="b">
+            <video src="./videos/video1.mp4" autoplay muted loop></video>
+        </div>
+    </div>
+</body>
+
+</html>

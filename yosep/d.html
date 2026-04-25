@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>popup_1(모달팝업)</title>
+    <link rel="stylesheet" href="./css/style1copy.css">
+    <style>
+        @charset "UTF-8";
+
+        * {
+            padding: 0;
+            margin: 0 auto;
+            list-style: none;
+            /* li 태그의 모양 삭제 */
+        }
+
+        a {
+            text-decoration: none;
+            /* a 태그의 밑줄 삭제 */
+        }
+
+        div.wrap {
+            width: 100%;
+        }
+
+        aside {
+            width: 1200px;
+            height: 300px;
+            background-color: antiquewhite;
+        }
+
+        article {
+            width: 1200px;
+            height: 250px;
+        }
+
+        article .not1 {
+            width: 400px;
+            height: 250px;
+            float: left;
+            background-color: teal;
+        }
+
+        article .not1 h3 {
+            font-size: 25px;
+            color: rgba(250, 235, 215, 0.886);
+            margin: 20px 0 10px 20px;
+        }
+
+        .noti_box li {
+            margin: 5px 0 5px 20px;
+        }
+
+        .noti_box li a {
+            line-height: 35px;
+            color: #333;
+        }
+
+        .noti_box li a:hover {
+            color: white;
+        }
+
+        article .gall {
+            width: 400px;
+            height: 250px;
+            float: left;
+            background-color: tomato;
+        }
+
+        article .link {
+            width: 400px;
+            height: 250px;
+            float: left;
+            background-color: peachpuff;
+        }
+
+        div#popup_bg {
+            position: fixed;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #00000077;
+            /* opacity: 0.5;
+    transition: opacity 1s; */
+        }
+
+        div#popup {
+            width: 600px;
+            height: 450px;
+            background-color: thistle;
+            border-radius: 30px;
+            position: absolute;
+            left: 30%;
+            top: 25%;
+        }
+
+        h3.phead {
+            text-align: center;
+            line-height: 100px;
+            color: white;
+        }
+
+        div.ptext {
+            color: steelblue;
+            background-color: #fffef7ba;
+            margin: 30px;
+            text-align: justify;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .close {
+            display: block;
+            /* a 태그는 inline 요소, 즉 block 요소로 변경해주어야 한다. */
+            /* text-align: right; */
+            margin-right: 30px;
+            border: 1px solid white;
+            width: 70px;
+            /* block 요소의 크기를 선언 */
+            height: 25px;
+            border-radius: 8px;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.39);
+            color: rgb(96, 85, 165);
+            font-size: 14px;
+            line-height: 25px;
+        }
+
+        div#popup_bg {
+            visibility: hidden;
+            border-radius: 10px;
+        }
+
+        div#popup_bg:target {
+            visibility: visible;
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <aside>
+            <article>
+                <div class="not1">
+                    <h3>공지사항</h3>
+                    <ul class="noti_box">
+                        <li><a href="#popup_bg">4벚함별관모</a></li>
+
+                    </ul>
+                </div>
+                <div class="gall">갤러리</div>
+                <div class="link">바로가기</div>
+            </article>
+        </aside>
+    </div>
+    <div id="popup_bg">
+        <div id="popup">
+            <h3 class="phead">남산 벚꽃 축제</h3>
+            <div class="ptext">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio rem, maxime ipsa non iste ipsum, quia
+                nihil sequi dolor dolore, eos enim ad commodi officiis labore est natus voluptatum molestiae!
+                Perspiciatis id ducimus quasi nihil porro illo, aliquam, debitis architecto culpa officia quaerat ea
+                nostrum dolorem rerum, cupiditate dicta inventore quibusdam at mollitia dolores maiores et natus!
+                Perferendis, explicabo eligendi!
+            </div>
+            <!-- a[href=#].close{X 닫기} -->
+            <a href="#" class="close">X 닫기</a>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

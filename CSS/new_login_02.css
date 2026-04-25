@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'bold';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2504-1@1.0/PyeojinGothic-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+body {
+    background-image: url(../images/realloginbk.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: -120px;
+    background-attachment: fixed;
+
+    height: 1000px;
+
+}
+
+.bk {
+    background: linear-gradient(rgba(54, 54, 54, 0), rgba(0, 0, 0, 0.35));
+    height: 1000px;
+}
+
+.logo {
+    width: 140px;
+    margin-top: 60px;
+    margin-left: 70px;
+}
+
+.box {
+    background-color: white;
+    width: 460px;
+    height: 650px;
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+    flex-direction: column;
+    align-self: center;
+}
+
+form {
+    width: 460px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+}
+
+.box p {
+    font-family: pret;
+    font-weight: bold;
+    font-size: 25px;
+    margin: 75px auto 5px;
+}
+
+.box #top {
+    display: block;
+    width: 370px;
+    border: 0;
+    border-radius: 2px;
+    background-color: rgb(248, 248, 248);
+
+    margin-top: 20px;
+    padding: 15px 18px 15px 18px;
+}
+
+.button .face {
+    background-color: rgb(21, 108, 248);
+    border: 1px solid rgb(18, 104, 243);
+}
+
+.button .google {
+    background-color: white;
+    border: 1px solid rgb(243, 243, 243);
+}
+
+.button .apple {
+    background-color: black;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+.button .app {
+    width: 12px;
+}
+
+.button .xbox {
+    background-color: rgb(14, 122, 14);
+    border: 1px solid rgb(13, 111, 13);
+}
+
+.button .play {
+    background-color: rgb(0, 74, 138);
+    border: 1px solid rgb(0, 74, 138);
+}
+
+.button {
+    margin-top: 20px;
+    display: flex;
+    gap: 7px;
+}
+
+.button a {
+    padding: 4px 26.5px;
+    border-radius: 10px;
+}
+
+.button img {
+    width: 15px;
+    justify-self: center;
+}
+
+.check {
+    accent-color: rgb(179, 24, 24);
+    zoom: 1.2;
+    margin-right: 5px;
+}
+
+.checkbox {
+    width: 370px;
+    display: flex;
+    margin-top: 20px;
+}
+
+.checkbox label {
+    font-size: 13px;
+}
+
+.sub {
+    margin-top: 60px;
+    background-color: rgb(255, 255, 255);
+    border: 1.7px solid rgb(225, 225, 225);
+    border-radius: 28px;
+    padding: 20px 25px;
+    cursor: pointer;
+}
+
+.sub a {
+    color: rgb(161, 161, 161);
+    font-size: 25px;
+}
+
+.sub:hover {
+    background-color: rgb(213, 37, 37);
+    border: 1.7px solid rgb(213, 37, 37);
+}
+
+.sub:hover > a {
+    color: white;
+}
+
+.newlogin {
+    display: block;
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 25px;
+    color: rgb(52, 52, 52);
+    letter-spacing: 1.2px;
+
+    &:hover {
+        color: black;
+    }
+}

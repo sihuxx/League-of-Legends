@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>리그 오브 레전드 | 게임 소개</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="shortcut icon" href="../images/favicon_LOL.svg" type="image/x-icon">
+
+</head>
+
+<body>
+
+  <!-- <header>
+  <div class="logo">
+    <a href="./index_02.html"><img src="./images/롤 로고.webp" alt=""></a>
+    </div>
+  <div class="list">
+  <a href="#champions">챔피언</a>
+  <a href="#modes">게임모드</a>
+  <a href="#structure">게임소개</a>
+  <a href="#items">아이템</a>
+  <a href="#roles">포지션 역할</a>
+</div>
+  </div>
+  <div class="right">
+    <a href="#runes">룬</a>
+    <a href="#goal">최종 목표</a>
+    <a href="./login_02.html" class="log">로그인</a>
+    <p>|</p>
+    <a href="./new_login_02.html" class="in">회원가입</a>
+  </div>
+</header> -->
+
+  <!-- <header>
+    <div class="logo">
+      <a href="../index_02.html"><img src="../images/favicon_LOL.svg" alt=""></a>
+    </div>
+    <div class="left">
+      <div class="list">
+        <a href="#structure">게임 소개</a>
+        <a href="#items">아이템</a>
+        <a href="#roles">포지션 역할</a>
+        <a href="#runes">룬</a>
+        <a href="#goal">최종 목표</a>
+      </div>
+    </div>
+    <div class="right">
+      <a href="../login_02.html" class="log">로그인</a>
+      <p>|</p>
+      <a href="../new_login_02.html" class="in">회원가입</a>
+    </div>
+  </header> 수정정 -->
+
+   <header>
+        <div class="logo">
+            <a href="../index_02.html"><img src="../images/favicon_LOL.svg" alt=""></a>
+        </div>
+        <div class="left">
+            <div class="list">
+                <a href="#structure">게임 소개</a>
+                <a href="#items">아이템</a>
+                <a href="#roles">포지션 역할</a>
+                <a href="#runes">룬</a>
+                <a href="#goal">최종 목표</a>
+            </div>
+        </div>
+        <div class="right">
+            <a href="../login_02.html" class="log">로그인</a>
+            <p>|</p>
+            <a href="../new_login_02.html" class="in">회원가입</a>
+        </div>
+    </header>
+
+  <section class="hero">
+    <div class="back">
+      <a class="left" href="../index_02.html">➤</a>
+      <a class="lefttext" href="../index_02.html">뒤로가기</a>
+    </div>
+    <h1 class="h1-bold">리그 오브 레전드 게임 소개</h1>
+    <div class="learn-more-btn-border">
+      <a href="#structure" class="learn-more-btn">더 알아보기</a>
+    </div>
+    <!-- 수정정 -->
+
+
+  </section>
+
+
+  <section class="section" id="structure">
+    <h2>게임 소개</h2>
+    <p>
+      리그 오브 레전드는 5대5 팀전 기반의 전략 게임으로, 각 팀은 넥서스를 파괴하기 위해 다양한 전략과 협동을 펼칩니다.
+    </p>
+
+    <div class="structure-grid">
+      <div class="structure-card">
+        <img src="./images/협곡.webp" alt="맵 이미지" />
+        <h3>소환사의 협곡</h3>
+        <p>
+          가장 대표적인 전장. 세 개의 라인(탑, 미드, 바텀)과 정글, 각종 오브젝트로 구성된 전통적인 5대5 전장입니다.
+        </p>
+      </div>
+      <div class="structure-card">
+        <img src="./images/넥서스.webp" alt="넥서스" />
+        <h3>넥서스</h3>
+        <p>
+          팀의 핵심 건물로, 이를 파괴하면 승리합니다. 넥서스를 방어하기 위해 적의 포탑과 억제기를 먼저 파괴해야 합니다.
+        </p>
+      </div>
+      <div class="structure-card">
+        <img src="./images/오브젝트.jpg" alt="오브젝트" />
+        <h3>전략적 오브젝트</h3>
+        <p>
+          드래곤, 바론, 협곡의 전령 같은 중립 몬스터들은 게임의 흐름을 바꾸는 중요한 전략 요소입니다.
+        </p>
+      </div>
+      <div class="structure-card">
+        <img src="./images/라인 역할.png" alt="라인 역할" />
+        <h3>라인과 역할</h3>
+        <p>
+          각 플레이어는 역할에 따라 탑, 정글, 미드, 원딜, 서포터 등 특정 라인에서 게임을 운영합니다.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="items">
+    <h2>아이템 시스템</h2>
+    <input type="radio" name="item-filter" ...>
+    <div class="dropdown-container">
+      <input type="radio" id="filter-all" name="item-filter" checked>
+      <input type="radio" id="filter-attack" name="item-filter">
+      <input type="radio" id="filter-defense" name="item-filter">
+      <input type="radio" id="filter-magic" name="item-filter">
+
+      <label for="filter-all" class="dropdown-label"></label>
+
+      <div class="dropdown-list">
+        <label for="filter-all">전체템</label>
+        <label for="filter-attack">공격형</label>
+        <label for="filter-defense">방어형</label>
+        <label for="filter-magic">마법형</label>
+      </div>
+
+      <div class="cards">
+        <div class="card attack">
+          <img src="./images/삼위일체.webp" alt="삼위일체" />
+          <h3>삼위일체</h3>
+          <p>공격형 아이템으로, 다양한 스탯과 효과를 제공합니다.</p>
+        </div>
+        
+
+        <div class="card defense">
+          <img src="./images/정령의 형상.webp" alt="정령의 형상" />
+          <h3>정령의 형상</h3>
+          <p>방어형 아이템으로, 생존력을 높여줍니다.</p>
+        </div>
+
+        <div class="card magic">
+          <img src="./images/라바돈.webp" alt="라바돈의 죽음모자" />
+          <h3>라바돈의 죽음모자</h3>
+          <p>마법형 아이템으로, 마법 피해와 이동속도 증가를 제공합니다.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="roles">
+    <h2>포지션 역할</h2>
+    <p>각각의 포지션은 팀 내에서 고유한 역할을 맡아 승리에 기여합니다. 전략적인 움직임과 역할 수행이 중요합니다.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="./images/가렌.webp" alt="탑" />
+        <h3>탑 라이너</h3>
+        <p>솔로 라인에서 상대를 견제하며, 한타 시 탱커 역할을 수행합니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/리신.png" alt="정글" />
+        <h3>정글러</h3>
+        <p>맵을 자유롭게 누비며 갱킹, 오브젝트 관리에 기여합니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/아리.webp" alt="미드" />
+        <h3>미드 라이너</h3>
+        <p>중앙에서 빠르게 성장 후 로밍과 팀 전투에 큰 영향을 미칩니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/이즈리얼.webp" alt="바텀" />
+        <h3>원거리 딜러(AD 캐리)</h3>
+        <p>후반 화력을 담당하며, 서포터와 함께 바텀 라인을 형성합니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/럭스.jpg" alt="서포터" />
+        <h3>서포터</h3>
+        <p>팀원을 보호하고, 시야 확보 및 이니시에이팅에 중요한 역할을 합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="runes">
+    <h2>룬 시스템</h2>
+    <p>룬은 챔피언의 플레이 스타일에 영향을 주는 커스터마이징 요소입니다. 전투 스타일에 맞게 룬을 설정해 전략적인 이점을 얻을 수 있습니다.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="./images/정밀.webp" alt="정밀" />
+        <h3>정밀</h3>
+        <p>지속적인 피해와 치명타를 강화하여 원딜과 전사에게 적합한 계열입니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/지배.webp" alt="지배" />
+        <h3>지배</h3>
+        <p>폭발적인 피해와 암살에 특화된 룬입니다. 암살자 챔피언에게 유리합니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/결의.webp" alt="결의" />
+        <h3>결의</h3>
+        <p>방어와 생존에 특화된 룬으로 탱커나 브루저 챔피언에게 적합합니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/마법 (1).webp" alt="마법" />
+        <h3>마법</h3>
+        <p>스킬 피해를 강화하고 마나, 이동 속도 등 유틸성을 높여주는 룬입니다.</p>
+      </div>
+      <div class="card">
+        <img src="./images/영감.webp" alt="영감" />
+        <h3>영감</h3>
+        <p>전략적이고 특이한 효과를, 마법은 스킬 피해와 유틸성을 강화하는 룬입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="goal">
+    <h2>게임의 최종 목표</h2>
+    <p>
+      리그 오브 레전드에서의 궁극적인 목표는 상대 팀의 본진에 위치한 <strong>넥서스(Nexus)</strong>를 파괴하는 것입니다.
+      이를 위해서는 팀원들과 협력하여 상대의 <strong>포탑(Turret)</strong>과 <strong>억제기(Inhibitor)</strong>를 차례로 파괴하며 전진해야 합니다.
+    </p>
+
+    <div class="goal-cards">
+      <div class="goal-card">
+        <img src="./images/넥서스 파괴.webp" alt="넥서스" />
+        <h3>넥서스 파괴</h3>
+        <p>넥서스는 게임의 승패를 결정하는 핵심 건물입니다. 이를 먼저 파괴한 팀이 게임에서 승리합니다.</p>
+      </div>
+
+      <div class="goal-card">
+        <img src="./images/억제기.png" alt="억제기" />
+        <h3>억제기 공략</h3>
+        <p>억제기를 파괴하면 강력한 슈퍼 미니언이 소환되어 넥서스를 공격하는 데 큰 도움을 줍니다.</p>
+      </div>
+
+      <div class="goal-card">
+        <img src="./images/운영.jpg" alt="전략적 목표" />
+        <h3>전략적 운영</h3>
+        <p>드래곤, 바론 등 오브젝트를 차지하고, 시야를 확보하며 유리한 전투를 이끌어가는 전략이 필수입니다.</p>
+      </div>
+
+      <div class="goal-card">
+        <img src="./images/팀워크.jpg" alt="팀워크" />
+        <h3>팀워크와 역할 수행</h3>
+        <p>포지션 별 역할에 따라 협력하며 움직이는 것이 게임 승리에 가장 중요한 요소입니다.</p>
+      </div>
+    </div>
+  </section>
+<footer>
+        <div class="topfoot">
+            <a href="#">고객지원</a>
+            <a href="#">학부모 전용 고객센터</a>
+            <a href="#">PC방</a>
+            <a href="#">라이엇 모바일 컴패니언 앱 다운로드</a>
+        </div>
+
+        <div class="footicon">
+            <ul>
+                <a href="#"><img src="" alt=""></a>
+                <a href="#"><img src="" alt=""></a>
+                <a href="#"><img src="" alt=""></a>
+                <a href="#"><img src="" alt=""></a>
+                <a href="#"><img src="" alt=""></a>
+            </ul>
+        </div>
+
+        <div class="footlogo">
+            <a href="">
+                <svg viewBox="0 0 24 24">
+                    <title>reddit</title>
+                    <path fill="#FFF"
+                        d="M14.2 15.3c.1.1.1.2 0 .3-.5.5-1.2.7-2.2.7-1 0-1.8-.2-2.2-.7-.1-.1-.1-.2 0-.3.1-.1.2-.1.3 0 .4.4 1 .6 1.9.6.9 0 1.5-.2 1.9-.6h.3zm-3.4-2.4c0-.5-.4-.9-.9-.9s-.9.4-.9.9.4.9.9.9.9-.4.9-.9zM24 12c0 6.6-5.4 12-12 12S0 18.6 0 12 5.4 0 12 0s12 5.4 12 12zm-5-.1c0-.9-.7-1.5-1.5-1.5-.4 0-.8.2-1.1.4-1.1-.7-2.5-1.1-4.1-1.2l.9-2.7 2.3.5c0 .7.6 1.3 1.3 1.3s1.3-.6 1.3-1.3-.6-1.3-1.3-1.3c-.5 0-1 .3-1.2.8l-2.5-.6c-.1 0-.2 0-.3.1l-1 3c-1.7 0-3.2.5-4.3 1.2-.3-.3-.6-.4-1-.4-.8.1-1.5.8-1.5 1.7 0 .6.3 1.1.8 1.3 0 .2-.1.3-.1.5 0 2.3 2.8 4.1 6.3 4.1s6.3-1.9 6.3-4.1v-.5c.4-.2.7-.7.7-1.3zm-4.9.1c-.5 0-.9.4-.9.9s.4.9.9.9.9-.4.9-.9c.1-.5-.4-.9-.9-.9z" />
+                </svg>
+            </a>
+            <a href="#">
+                <svg viewBox="0 0 13.26 13.3">
+                    <title>instagram</title>
+                    <path
+                        d="M6.67 3.24a3.43 3.43 0 1 0 3.42 3.44 3.43 3.43 0 0 0-3.42-3.44Zm0 5.65a2.22 2.22 0 1 1 2.22-2.22 2.21 2.21 0 0 1-2.22 2.22Z"
+                        transform="translate(-.04 .05)" style="fill:#fdfefe;fill-rule:evenodd" />
+                    <path d="M11 3.08a.8.8 0 1 1-.8-.8.8.8 0 0 1 .8.8Z" transform="translate(-.04 .05)"
+                        style="fill:#fdfefe" />
+                    <path
+                        d="M6.67 0H3.92A5 5 0 0 0 2.3.31a3.31 3.31 0 0 0-1.18.77 3.31 3.31 0 0 0-.77 1.18A5.29 5.29 0 0 0 0 3.88v5.5A5.22 5.22 0 0 0 .35 11a3.35 3.35 0 0 0 .77 1.19 3.42 3.42 0 0 0 1.18.76 4.75 4.75 0 0 0 1.62.31h5.5a4.75 4.75 0 0 0 1.58-.32 3.15 3.15 0 0 0 1.18-.76A3.35 3.35 0 0 0 13 11a5 5 0 0 0 .31-1.61V3.88A5 5 0 0 0 13 2.26a3.46 3.46 0 0 0-2-2A5 5 0 0 0 9.37 0a26.88 26.88 0 0 1-2.7 0Zm0 1.2h2.69a3.78 3.78 0 0 1 1.24.23 2.21 2.21 0 0 1 1.27 1.27 3.67 3.67 0 0 1 .23 1.23v5.39a3.78 3.78 0 0 1-.23 1.24 2.21 2.21 0 0 1-1.27 1.27 3.77 3.77 0 0 1-1.24.22H4a3.77 3.77 0 0 1-1.24-.22 2.21 2.21 0 0 1-1.27-1.27 3.78 3.78 0 0 1-.23-1.24V3.93a3.67 3.67 0 0 1 .21-1.23 2.21 2.21 0 0 1 1.27-1.27A3.78 3.78 0 0 1 4 1.2c.68.01.89 0 2.67 0Z"
+                        transform="translate(-.04 .05)" style="fill:#fdfefe;fill-rule:evenodd" />
+                </svg>
+            </a>
+            <a href="#">
+                <svg viewBox="0 0 15 15">
+                    <title>facebook</title>
+                    <path
+                        d="M15 7.54A7.5 7.5 0 1 0 6.33 15V9.73h-1.9V7.54h1.9V5.91a2.65 2.65 0 0 1 2.83-3 12.09 12.09 0 0 1 1.68.14v1.86H9.9a1.09 1.09 0 0 0-1.23 1.18V7.5h2.08l-.33 2.19H8.67v5.27A7.54 7.54 0 0 0 15 7.54Z" />
+                </svg>
+            </a>
+            <a href="#">
+                <svg viewBox="0 0 1200 1227">
+                    <title>twitter</title>
+                    <path
+                        d="M714.163 519.284 1160.89 0h-105.86L667.137 450.887 357.328 0H0l468.492 681.821L0 1226.37h105.866l409.625-476.152 327.181 476.152H1200L714.137 519.284h.026ZM569.165 687.828l-47.468-67.894-377.686-540.24h162.604l304.797 435.991 47.468 67.894 396.2 566.721H892.476L569.165 687.854v-.026Z" />
+                </svg>
+            </a>
+        </div>
+
+        <div class="footwhere">
+            <img src="./images/riot.svg" alt="">
+            <p class="topp">
+                ™ & © 2025 Riot Games, Inc. League of Legends and all related logos, characters, names and distinctive likenesses thereof are exclusive property of Riot Games, Inc. All Rights Reserved.</p>
+            </p>
+            <p class="bottomp">
+                <br>
+                라이엇게임즈코리아 유한회사 서울특별시 강남구 테헤란로 521 30층 (삼성동, 파르나스타워)
+                <br>
+                대표자 : 조혁진 | 대표전화 : 02-3454-1560 | FAX : 02-3454-1565 사업자등록번호 : 120-87-68488
+                <br>
+                통신판매업신고 : 2011-서울강남-02718
+            </p>
+        </div>
+
+        <div class="footrule">
+            <ul>
+                <a href="#">서비스 약관</a>
+                <span><a href="#">개인정보 처리방침</a></span>
+                <a href="#">서비스 상태</a>
+                <a href="#">게임시간 선택제</a>
+                <a href="#">사회공헌</a>
+                <a href="#">사업자정보확인</a>
+                <a href="#">쿠키 설정</a>
+            </ul>
+        </div>
+
+        <div class="footage">
+            <div class="infootage">
+                <img src="./images/footer.png" alt="">
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

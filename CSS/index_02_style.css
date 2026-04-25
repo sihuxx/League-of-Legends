@@ -1,0 +1,619 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: 'pret';
+    src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+header {
+    position: fixed;
+    display: flex;
+    height: 85px;
+    width: 100%;
+    background-color: #16202fe8;
+    z-index: 1;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+}
+
+.list a {
+    color: white;
+    margin-right: 80px;
+    font-family: pret;
+    font-size: 18px;
+    transition: .3s;
+
+    &:hover {
+        color: rgb(233, 218, 87);
+    }
+}
+
+header .logo {
+    align-content: center;
+    padding-left: 80px;
+}
+
+header img {
+    width: 100px;
+}
+
+.left {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    width: 50%;
+}
+
+.right {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 10px;
+}
+
+.right a {
+    color: white;
+    margin-right: 40px;
+    margin-left: 40px;
+    font-size: 18px;
+    font-family: pret;
+    transition: .3s;
+
+    &:hover {
+        color: rgb(233, 218, 87);
+    }
+}
+
+.right p {
+    color: white;
+    text-align: center;
+}
+
+/* main */
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    height: 740px;
+    width: 100%;
+    background-image: url(../images/lolchambk.gif);
+    background-repeat: no-repeat;
+}
+
+main .blackbk {
+    width: 100%;
+    height: 740px;
+    background-color: rgba(0, 0, 0, 0.25);
+    align-content: center;
+}
+
+main .container {
+    justify-items: center;
+}
+
+main .container img {
+    width: 300px;
+    display: block;
+    margin-bottom: 25px;
+}
+
+main .container a {
+    font-size: 19px;
+    background-color: #f2c94c;
+    color: black;
+    padding: 20px 30px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #d1b63b;
+    }
+}
+
+.a-border {
+    padding: 23px 3px;
+    border: 1px solid white;
+}
+
+/* section */
+
+/* article 새소식 */
+
+article#news {
+    background: linear-gradient(rgb(255, 255, 255), rgb(235, 235, 235));
+    width: 100%;
+    height: 625px;
+}
+
+#news .bold {
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+    margin-left: 185px;
+    margin-bottom: 33px;
+    margin-top: 33px;
+}
+
+#news .boxcontainer {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+#news .box {
+    height: 420px;
+    width: 480px;
+    cursor: pointer;
+    margin-right: 35px;
+}
+
+#news .box:hover > .imgbox > img {
+    transform: scale(1.1);
+}
+
+#news .box:hover > .imgbox > p {
+    transform: scale(1.1);
+}
+
+#news .imgbox {
+    width: 480px;
+    height: 270px;
+    overflow: hidden;
+}
+
+.imgbox img {
+    transform: scale(1.0);
+    transition: .3s;
+}
+
+#news .toptext {
+    display: flex;
+    align-items: center;
+    font-family: pret;
+    gap: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.toptext .update {
+    color: rgb(220, 188, 71);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.toptext .line {
+    color: rgb(205, 205, 205);
+    font-size: 14px;
+}
+
+.toptext .date {
+    font-size: 14px;
+}
+
+#news .undertext {
+    font-family: pret;
+}
+
+.undertext h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.undertext p {
+    font-size: 17px;
+}
+
+/* article 챔피언 */
+
+article#champion {
+    width: 100%;
+    height: 800px;
+    background-image: url(../images/championbk.avif);
+    background-repeat: no-repeat;
+}
+
+#champion .container {
+    height: 800px;
+    justify-content: center;
+    align-items: center;
+    padding-right: 300px;
+    display: flex;
+}
+
+#champion .container img {
+    width: 450px;
+}
+
+#champion .container .text {
+    color: white;
+    padding-left: 100px;
+}
+
+.container .text h1 {
+    font-style: italic;
+    font-size: 25px;
+}
+
+.container .text h3 {
+    font-style: italic;
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.container .text p {
+    font-size: 17px;
+    margin-bottom: 70px;
+}
+
+#champion .container a {
+    font-size: 19px;
+    background-color: #f2c94c;
+    color: black;
+    padding: 20px 30px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #d1b63b;
+    }
+}
+
+#champion .a-border {
+    width: fit-content;
+    padding: 23px 3px;
+    border: 1px solid white;
+}
+
+/* article 게임 모드 */
+
+
+
+article#gamemod {
+    width: 100%;
+    height: 800px;
+    background-image: url(../images/gamemodbk.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#gamemod .blackbk {
+    width: 100%;
+    height: 800px;
+    background-color: rgba(23, 24, 44, 0.85);
+    display: flex;
+    align-items: end;
+    justify-content: space-around;
+}
+
+#gamemod .modebox {
+    width: 500px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#gamemod input {
+    display: none;
+}
+
+#gamemod label {
+    width: 500px;
+    cursor: pointer;
+}
+
+#gamemod label:hover > img {
+    transform: scale(1.1);
+}
+
+
+#gamemod label:hover > p {
+    transform: scale(1.05);
+    letter-spacing: 1.5px;
+}
+
+#gamemod label img {
+    width: 150px;
+    opacity: 0.5;
+    border-radius: 5px;
+    transform: scale(1.0);
+    transition: .3s;
+}
+
+#gamemod label:hover > img {
+    opacity: 1;
+}
+
+#gamemod input:checked ~ label > img {
+    opacity: 1;
+}
+
+#gamemod label p {
+    font-size: 30px;
+    color: white;
+    transform: scale(1.0);
+    transition: .3s;
+    font-weight: bold;
+}
+
+#gamemod .mode p {
+    color: rgb(255, 255, 255);
+}
+
+#gamemod .mode .bold {
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+#gamemod .mode .nomal {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#gamemod .modebox #mode01 {
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: .5s;
+}
+
+#gamemod .modebox #mode01:checked ~ .mode01 {
+    height: 200px;
+    opacity: 1;
+}
+
+#gamemod .modebox #mode01:checked ~ label > img {
+    width: 100px;
+}
+
+#gamemod .modebox #mode02 {
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: .5s;
+}
+
+#gamemod .modebox #mode02:checked ~ .mode02 {
+    height: 200px;
+    opacity: 1;
+}
+
+#gamemod .modebox #mode02:checked ~ label > img {
+    width: 100px;
+}
+
+#gamemod .modebox #mode03 {
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: .5s;
+}
+
+#gamemod .modebox #mode03:checked ~ .mode03 {
+    height: 200px;
+    opacity: 1;
+}
+
+#gamemod .modebox #mode03:checked ~ label > img {
+    width: 100px;
+}
+
+#gamemod .textbox {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    align-items: center;
+    position: absolute;
+    margin-top: 100px;
+}
+
+#gamemod .textbox p {
+    font-size: 25px;
+}
+
+#gamemod .textbox h1 {
+    font-style: italic;
+    font-size: 70px;
+    margin-bottom: 35px;
+}
+
+#gamemod .textbox a {
+    font-size: 19px;
+    background-color: #f2c94c;
+    color: black;
+    padding: 20px 30px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #d1b63b;
+    }
+}
+
+/* 게임 소개 */
+
+article#explain {
+    width: 100%;
+    height: 800px;
+    background-image: url(../images/gameexplain.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#explain .blackbk {
+    width: 100%;
+    height: 800px;
+    background-color: rgba(23, 24, 44, 0.85);
+}
+
+#explain .excontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+}
+
+#explain .excontainer img {
+    width: 350px;
+}
+
+#explain .excontainer .text {
+    color: white;
+    margin-right: 80px;
+    justify-items: end;
+}
+
+.excontainer .text h1 {
+    font-style: italic;
+    font-size: 25px;
+}
+
+.excontainer .text h3 {
+    font-style: italic;
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.excontainer .text p {
+    font-size: 17px;
+    margin-bottom: 70px;
+}
+
+.excontainer a {
+    font-size: 19px;
+    background-color: #f2c94c;
+    color: black;
+    padding: 20px 30px;
+    transition: .3s;
+
+    &:hover {
+        background-color: #d1b63b;
+    }
+}
+
+/* footer */
+
+footer {
+    height: 710px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topfoot {
+    padding: 50px;
+    border-top: 1px solid #434343;
+    height: 80px;
+    width: 100%;
+    background-color: #292929;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.topfoot a {
+    width: fit-content;
+    color: white;
+    font-weight: 550;
+    border-radius: 10px;
+    transition: .3s;
+    padding: 5px 20px;
+    font-size: 18px;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+}
+
+.footlogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    background-color: black;
+    margin-top: 10px;
+    margin-bottom: 60px;
+}
+
+.footlogo svg {
+    margin-top: 5px;
+    width: 20px;
+    fill: white;
+}
+
+.footlogo a {
+    background-color: #292929;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+.footwhere {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footwhere img {
+    width: 130px;
+    opacity: .5;
+    margin-bottom: 30px;
+
+    &:hover {
+        opacity: 1;
+    }
+}
+
+.footwhere .topp {
+    color: white;
+    width: 740px;
+    font-size: 17px;
+    text-align: center;
+    opacity: 0.5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footwhere .bottomp {
+    color: white;
+    width: 740px;
+    font-size: 17px;
+    text-align: center;
+    opacity: 0.5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footrule ul a{
+    width: fit-content;
+    color: white;
+    border-radius: 10px;
+    transition: .3s;
+    padding: 8px 20px;
+    letter-spacing: 1.2px;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+.footrule ul span {
+    font-weight: bold;
+}
+
+.footrule ul {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
